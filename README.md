@@ -48,6 +48,6 @@ As a banking professional transitioning into technology, I enjoy creating practi
 
 ## Author
 
-** Teri Harmon **
+**Teri Harmon**
 
 Aspiring Quality Engineer | Technology Professional | Lifelong Learner
