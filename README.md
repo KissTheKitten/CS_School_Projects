@@ -1,4 +1,4 @@
-💻 C# School Projects
+# 💻 C# School Projects
 Welcome to my C# School Projects repository!
 
 This repository contains projects completed during my programming coursework and personal studies using C#. Each project represents a step in my journey toward becoming a technology professional while developing skills in software development, problem solving, object-oriented programming, and application design.
